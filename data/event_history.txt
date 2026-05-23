@@ -1,0 +1,37 @@
+=== System Started ===
+=== System Started ===
+=== System Started ===
+Student REGISTERED: sawad (sawad@gmail.com)
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+Student REGISTERED: mirza (mirza@gmail.com)
+[2026-05-19] Student 101 registered for Event 2
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+=== System Started ===
+Student REGISTERED: sawad (sawad@gmail.com)
+=== System Started ===
+Student REGISTERED: kazi sawad Ibne Hosssain (sawad@gmail.com)
+[2026-05-20] Student 100 registered for Event 1
+Student 100 joined Club 3
+=== System Started ===
+=== System Started ===
+Student REGISTERED: Kazi sawad ibne hossain (sawad@gmail.com)
+=== System Started ===
+Student REGISTERED: Kazi sawad ibne hossain (sawad@gmail.com)
+[2026-05-20] Student 100 registered for Event 2
+Student 100 joined Club 3
+=== System Started ===
+Student REGISTERED: kazi sawad ibne hossain (sawad@gmail.com)
+[2026-05-20] Student 100 registered for Event 1
+Student 100 joined Club 4
+=== System Started ===
+=== System Started ===
